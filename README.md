@@ -12,6 +12,13 @@ All content lives in `products.json`.
     node build.mjs
     npx serve dist
 
+## Deploy
+- git branch --show-current
+- git status
+- git add -A
+- git commit -m "Temporarily take PDF products offline"
+- git push
+
 ## Deploy (Cloudflare Workers with static assets)
 Cloudflare creates a Worker, not a Pages project, when you connect a Git repo. This repo is set up for that.
 - `wrangler.jsonc` names the Worker `clg-site`, serves `dist/` as static assets and binds the R2 bucket `clg-pdfs` as `PDFS`.
